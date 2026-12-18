@@ -7,3 +7,4 @@ c2e545024b11fd24b1ac20162a633f354b59385b26c76a0390f437b15521ce45  Horizon-Enhanc
 781e11f7aa3d159964c005dc6dd85fc574557a69f9970fcfc7e1595f0c0b2952  Horizon-Enhanced-Windows-x64-v0.4.1.zip
 e6a56cd9c26b851cebf4d85cda0d4da4afc54c804e1304dde060a37ce82254f6  Horizon-Enhanced-Windows-x64-v0.4.2-ubo-experimental.1.zip
 eaa2bd1697e93bce6812c57622b86e53b9f7aa2cd4a5d87239873a0ab5ebd76b  Horizon-Enhanced-macOS-arm64-v0.4.2-ubo-experimental.1.zip
+44ce1d6eae46b848a67d3bf4aa076af0741fc9d52eb0f87dfe6f3be237167326  Horizon-Enhanced-Windows-x64-v0.4.3.zip
